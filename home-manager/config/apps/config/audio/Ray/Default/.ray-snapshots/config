@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	worktree = /home/death/Ray Sessions/Default
+[user]
+	email = death@DTLinix
+	name = death

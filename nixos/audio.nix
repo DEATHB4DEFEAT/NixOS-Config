@@ -8,6 +8,7 @@
     environment = {
         systemPackages = with pkgs; [
             carla
+            raysession
             lsp-plugins
             rnnoise-plugin
             deepfilternet

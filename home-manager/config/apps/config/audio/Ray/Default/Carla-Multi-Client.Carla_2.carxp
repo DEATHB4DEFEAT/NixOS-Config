@@ -678,6 +678,7 @@
 
   <Data>
    <Active>Yes</Active>
+   <DryWet>0</DryWet>
    <ControlChannel>1</ControlChannel>
    <Options>0x0</Options>
 
@@ -946,195 +947,6 @@ dHJvbGxlcj48L1ZTVDNQbHVnaW5TdGF0ZT4A
   </Data>
  </Plugin>
 
- <!-- Fluida -->
- <Plugin>
-  <Info>
-   <Type>LV2</Type>
-   <Name>Fluida</Name>
-   <URI>https://github.com/brummer10/Fluida.lv2</URI>
-  </Info>
-
-  <Data>
-   <Active>No</Active>
-   <ControlChannel>1</ControlChannel>
-   <Options>0x3f0</Options>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#String</Type>
-    <Key>http://lv2plug.in/ns/ext/atom#Path</Key>
-    <Value>/drives/LES/Soundfonts/🗿4.sf2</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Float</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#reverb_level</Key>
-    <Value>MzMzPw==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Float</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#reverb_width</Key>
-    <Value>AAAIQQ==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Float</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#reverb_damp</Key>
-    <Value>zczMPg==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Float</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#reverb_size</Key>
-    <Value>mpkZPw==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Int</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#reverb_on</Key>
-    <Value>AAAAAA==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Int</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#chorus_type</Key>
-    <Value>AAAAAA==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Float</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#chorus_depth</Key>
-    <Value>AABAQA==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Float</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#chorus_speed</Key>
-    <Value>mpmZPg==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Float</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#chorus_lev</Key>
-    <Value>AABAQA==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Int</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#chorus_voices</Key>
-    <Value>AwAAAA==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Int</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#chorus_on</Key>
-    <Value>AAAAAA==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Int</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#channel_pressure</Key>
-    <Value>AAAAAA==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Float</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#gain</Key>
-    <Value>exSuPg==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Int</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#velocity</Key>
-    <Value>QQAAAA==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Float</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#finetuning</Key>
-    <Value>AADcQw==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Int</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#channel</Key>
-    <Value>DgAAAA==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Int</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#instrument</Key>
-    <Value>AAAAAA==</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Vector</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#channel_list</Key>
-    <Value>BAAAAAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Vector</Type>
-    <Key>https://github.com/brummer10/Fluida.lv2#midicc</Key>
-    <Value>BAAAAAcAAAAAAAAAAAAAAAAAAAAAAAAA</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://kxstudio.sf.net/ns/carla/property</Type>
-    <Key>CarlaSkinIsCompacted</Key>
-    <Value>true</Value>
-   </CustomData>
-  </Data>
- </Plugin>
-
- <!-- MIDI File -->
- <Plugin>
-  <Info>
-   <Type>LV2</Type>
-   <Name>MIDI File</Name>
-   <URI>http://kxstudio.sf.net/carla/plugins/midifile</URI>
-  </Info>
-
-  <Data>
-   <Active>Yes</Active>
-   <ControlChannel>1</ControlChannel>
-   <Options>0x5</Options>
-
-   <Parameter>
-    <Index>1</Index>
-    <Name>Repeat Mode</Name>
-    <Symbol>repeat_mode</Symbol>
-    <Value>0</Value>
-   </Parameter>
-
-   <Parameter>
-    <Index>2</Index>
-    <Name>Host Sync</Name>
-    <Symbol>host_sync</Symbol>
-    <Value>1</Value>
-   </Parameter>
-
-   <Parameter>
-    <Index>3</Index>
-    <Name>Enabled</Name>
-    <Symbol>enabled</Symbol>
-    <Value>1</Value>
-   </Parameter>
-
-   <CustomData>
-    <Type>http://lv2plug.in/ns/ext/atom#Path</Type>
-    <Key>http://kxstudio.sf.net/ns/carla/file</Key>
-    <Value>C418-Mice_On_Venus.mid</Value>
-   </CustomData>
-
-   <CustomData>
-    <Type>http://kxstudio.sf.net/ns/carla/property</Type>
-    <Key>CarlaSkinIsCompacted</Key>
-    <Value>false</Value>
-   </CustomData>
-  </Data>
- </Plugin>
-
  <!-- LSP Return Stereo -->
  <Plugin>
   <Info>
@@ -1200,192 +1012,141 @@ dHJvbGxlcj48L1ZTVDNQbHVnaW5TdGF0ZT4A
  <ExternalPatchbay>
   <Connection>
    <Source>Null Comms Source:capture_FL</Source>
-   <Target>equibop-267:input_FL</Target>
+   <Target>PipeWire ALSA [code]/ALSA Capture [code]:input_FL</Target>
   </Connection>
   <Connection>
    <Source>Null Comms Source:capture_FR</Source>
-   <Target>equibop-267:input_FR</Target>
+   <Target>PipeWire ALSA [code]/ALSA Capture [code]:input_FR</Target>
   </Connection>
   <Connection>
    <Source>HyperX QuadCast Analog Stereo:capture_FL</Source>
-   <Target>Noise Suppressor for Voice (Stereo):Input (L)</Target>
+   <Target>Carla-Multi-Client.Carla_2/Noise Suppressor for Voice (Stereo):Input (L)</Target>
   </Connection>
   <Connection>
    <Source>HyperX QuadCast Analog Stereo:capture_FR</Source>
-   <Target>Noise Suppressor for Voice (Stereo):Input (R)</Target>
+   <Target>Carla-Multi-Client.Carla_2/Noise Suppressor for Voice (Stereo):Input (R)</Target>
   </Connection>
   <Connection>
-   <Source>LSP Sidechain Compressor Stereo:Output L</Source>
+   <Source>Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Output L</Source>
    <Target>Null General Sink:playback_FL</Target>
   </Connection>
   <Connection>
-   <Source>LSP Sidechain Compressor Stereo:Output R</Source>
+   <Source>Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Output R</Source>
    <Target>Null General Sink:playback_FR</Target>
   </Connection>
   <Connection>
-   <Source>equibop:output_FL</Source>
-   <Target>Null Comms Sink:playback_FL</Target>
+   <Source>Carla-Multi-Client.Carla_2/Out Headphones:output_1</Source>
+   <Target>Carla-Multi-Client.Carla_2/Deaf .(:input_1</Target>
   </Connection>
   <Connection>
-   <Source>equibop:output_FR</Source>
-   <Target>Null Comms Sink:playback_FR</Target>
+   <Source>Carla-Multi-Client.Carla_2/Out Headphones:output_2</Source>
+   <Target>Carla-Multi-Client.Carla_2/Deaf .(:input_2</Target>
   </Connection>
   <Connection>
-   <Source>LSP Limiter Stereo:Output L</Source>
-   <Target>Out Headphones:input_1</Target>
-  </Connection>
-  <Connection>
-   <Source>LSP Limiter Stereo:Output L</Source>
-   <Target>Out Speakers:input_1</Target>
-  </Connection>
-  <Connection>
-   <Source>LSP Limiter Stereo:Output R</Source>
-   <Target>Out Headphones:input_2</Target>
-  </Connection>
-  <Connection>
-   <Source>LSP Limiter Stereo:Output R</Source>
-   <Target>Out Speakers:input_2</Target>
-  </Connection>
-  <Connection>
-   <Source>Deaf .(:output_1</Source>
-   <Target>HyperX QuadCast Analog Stereo:playback_FL</Target>
-  </Connection>
-  <Connection>
-   <Source>Deaf .(:output_2</Source>
-   <Target>HyperX QuadCast Analog Stereo:playback_FR</Target>
-  </Connection>
-  <Connection>
-   <Source>Out Headphones:output_1</Source>
-   <Target>Deaf .(:input_1</Target>
-  </Connection>
-  <Connection>
-   <Source>Out Headphones:output_2</Source>
-   <Target>Deaf .(:input_2</Target>
-  </Connection>
-  <Connection>
-   <Source>Out Speakers:output_1</Source>
+   <Source>Carla-Multi-Client.Carla_2/Out Speakers:output_1</Source>
    <Target>Navi 31 HDMI/DP Audio Digital Stereo (HDMI 2) [Sceptre L27]:playback_FL</Target>
   </Connection>
   <Connection>
-   <Source>Out Speakers:output_2</Source>
+   <Source>Carla-Multi-Client.Carla_2/Out Speakers:output_2</Source>
    <Target>Navi 31 HDMI/DP Audio Digital Stereo (HDMI 2) [Sceptre L27]:playback_FR</Target>
   </Connection>
   <Connection>
-   <Source>Noise Suppressor for Voice (Stereo):Output (L)</Source>
-   <Target>Audio Gain (Stereo):input_1</Target>
+   <Source>Carla-Multi-Client.Carla_2/Noise Suppressor for Voice (Stereo):Output (L)</Source>
+   <Target>Carla-Multi-Client.Carla_2/Audio Gain (Stereo):input_1</Target>
   </Connection>
   <Connection>
-   <Source>Noise Suppressor for Voice (Stereo):Output (R)</Source>
-   <Target>Audio Gain (Stereo):input_2</Target>
+   <Source>Carla-Multi-Client.Carla_2/Noise Suppressor for Voice (Stereo):Output (R)</Source>
+   <Target>Carla-Multi-Client.Carla_2/Audio Gain (Stereo):input_2</Target>
   </Connection>
   <Connection>
-   <Source>Audio Gain (Stereo):output_1</Source>
+   <Source>Carla-Multi-Client.Carla_2/Audio Gain (Stereo):output_1</Source>
    <Target>Null Comms Source:playback_FL</Target>
   </Connection>
   <Connection>
-   <Source>Audio Gain (Stereo):output_2</Source>
+   <Source>Carla-Multi-Client.Carla_2/Audio Gain (Stereo):output_2</Source>
    <Target>Null Comms Source:playback_FR</Target>
   </Connection>
   <Connection>
-   <Source>Nyasynth:output_1</Source>
-   <Target>Null Comms Source:playback_FL</Target>
+   <Source>Carla-Multi-Client.Carla_2/Nyasynth:output_1</Source>
+   <Target>Carla-Multi-Client.Carla_2/LSP Return Stereo:Input L</Target>
   </Connection>
   <Connection>
-   <Source>Nyasynth:output_1</Source>
-   <Target>LSP Return Stereo:Input L</Target>
+   <Source>Carla-Multi-Client.Carla_2/Nyasynth:output_2</Source>
+   <Target>Carla-Multi-Client.Carla_2/LSP Return Stereo:Input R</Target>
   </Connection>
   <Connection>
-   <Source>Nyasynth:output_2</Source>
-   <Target>Null Comms Source:playback_FR</Target>
+   <Source>Carla-Multi-Client.Carla_2/LSP Return Stereo:Output L</Source>
+   <Target>Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Input L</Target>
   </Connection>
   <Connection>
-   <Source>Nyasynth:output_2</Source>
-   <Target>LSP Return Stereo:Input R</Target>
+   <Source>Carla-Multi-Client.Carla_2/LSP Return Stereo:Output R</Source>
+   <Target>Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Input R</Target>
   </Connection>
   <Connection>
-   <Source>Fluida:Out</Source>
-   <Target>Null Comms Source:playback_FL</Target>
+   <Source>Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Output L</Source>
+   <Target>Carla-Multi-Client.Carla_2/Out Headphones:input_1</Target>
   </Connection>
   <Connection>
-   <Source>Fluida:Out</Source>
-   <Target>LSP Return Stereo:Input L</Target>
+   <Source>Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Output L</Source>
+   <Target>Carla-Multi-Client.Carla_2/Out Speakers:input_1</Target>
   </Connection>
   <Connection>
-   <Source>Fluida:Out1</Source>
-   <Target>Null Comms Source:playback_FR</Target>
+   <Source>Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Output R</Source>
+   <Target>Carla-Multi-Client.Carla_2/Out Headphones:input_2</Target>
   </Connection>
   <Connection>
-   <Source>Fluida:Out1</Source>
-   <Target>LSP Return Stereo:Input R</Target>
+   <Source>Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Output R</Source>
+   <Target>Carla-Multi-Client.Carla_2/Out Speakers:input_2</Target>
   </Connection>
   <Connection>
-   <Source>LSP Return Stereo:Output L</Source>
-   <Target>LSP Limiter Stereo:Input L</Target>
+   <Source>Carla-Multi-Client.Carla_2/Deaf .(:output_1</Source>
+   <Target>HyperX QuadCast Analog Stereo:playback_FL</Target>
   </Connection>
   <Connection>
-   <Source>LSP Return Stereo:Output R</Source>
-   <Target>LSP Limiter Stereo:Input R</Target>
+   <Source>Carla-Multi-Client.Carla_2/Deaf .(:output_2</Source>
+   <Target>HyperX QuadCast Analog Stereo:playback_FR</Target>
   </Connection>
   <Connection>
    <Source>Null General Sink:monitor_FL</Source>
-   <Target>LSP Return Stereo:Input L</Target>
+   <Target>Carla-Multi-Client.Carla_2/LSP Return Stereo:Input L</Target>
   </Connection>
   <Connection>
    <Source>Null General Sink:monitor_FR</Source>
-   <Target>LSP Return Stereo:Input R</Target>
+   <Target>Carla-Multi-Client.Carla_2/LSP Return Stereo:Input R</Target>
   </Connection>
   <Connection>
    <Source>Null Music Sink:monitor_FL</Source>
-   <Target>LSP Sidechain Compressor Stereo:Input L</Target>
+   <Target>Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Input L</Target>
   </Connection>
   <Connection>
    <Source>Null Music Sink:monitor_FR</Source>
-   <Target>LSP Sidechain Compressor Stereo:Input R</Target>
+   <Target>Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Input R</Target>
   </Connection>
   <Connection>
    <Source>Null Comms Sink:monitor_FL</Source>
-   <Target>LSP Sidechain Compressor Stereo:Sidechain input Left</Target>
+   <Target>Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Sidechain input Left</Target>
   </Connection>
   <Connection>
    <Source>Null Comms Sink:monitor_FL</Source>
-   <Target>LSP Return Stereo:Input L</Target>
+   <Target>Carla-Multi-Client.Carla_2/LSP Return Stereo:Input L</Target>
   </Connection>
   <Connection>
    <Source>Null Comms Sink:monitor_FR</Source>
-   <Target>LSP Sidechain Compressor Stereo:Sidechain input Right</Target>
+   <Target>Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Sidechain input Right</Target>
   </Connection>
   <Connection>
    <Source>Null Comms Sink:monitor_FR</Source>
-   <Target>LSP Return Stereo:Input R</Target>
+   <Target>Carla-Multi-Client.Carla_2/LSP Return Stereo:Input R</Target>
   </Connection>
   <Connection>
    <Source>Midi-Bridge:Portable G: MIDI 1 (capture)</Source>
-   <Target>MIDI Transpose:events-in</Target>
+   <Target>Carla-Multi-Client.Carla_2/MIDI Transpose:events-in</Target>
   </Connection>
   <Connection>
-   <Source>Midi-Bridge:Portable G: MIDI 1 (capture)</Source>
-   <Target>MIDI File:events-in</Target>
-  </Connection>
-  <Connection>
-   <Source>MIDI Transpose:events-out</Source>
-   <Target>Fluida:events-in</Target>
-  </Connection>
-  <Connection>
-   <Source>MIDI Transpose:events-out</Source>
-   <Target>Nyasynth:events-in</Target>
-  </Connection>
-  <Connection>
-   <Source>MIDI File:events-out</Source>
-   <Target>Nyasynth:events-in</Target>
-  </Connection>
-  <Connection>
-   <Source>MIDI File:events-out</Source>
-   <Target>Fluida:events-in</Target>
+   <Source>Carla-Multi-Client.Carla_2/MIDI Transpose:events-out</Source>
+   <Target>Carla-Multi-Client.Carla_2/Nyasynth:events-in</Target>
   </Connection>
   <Positions>
-   <Position x1="1387" y1="974">
-    <Name>Carla</Name>
-   </Position>
    <Position x1="1741" y1="1522">
     <Name>Null Comms Source</Name>
    </Position>
@@ -1419,47 +1180,32 @@ dHJvbGxlcj48L1ZTVDNQbHVnaW5TdGF0ZT4A
    <Position x1="1828" y1="893" x2="2224" y2="893">
     <Name>BLE MIDI 1</Name>
    </Position>
-   <Position x1="1114" y1="1128" pluginId="0">
+   <Position x1="1114" y1="1128">
     <Name>LSP Sidechain Compressor Stereo</Name>
    </Position>
-   <Position x1="1811" y1="1194" pluginId="1">
+   <Position x1="1811" y1="1194">
     <Name>LSP Limiter Stereo</Name>
    </Position>
-   <Position x1="2175" y1="1127" pluginId="2">
+   <Position x1="2175" y1="1127">
     <Name>Deaf .(</Name>
    </Position>
-   <Position x1="1998" y1="1127" pluginId="3">
+   <Position x1="1998" y1="1127">
     <Name>Out Headphones</Name>
    </Position>
-   <Position x1="2001" y1="1223" pluginId="4">
+   <Position x1="2001" y1="1223">
     <Name>Out Speakers</Name>
    </Position>
-   <Position x1="1301" y1="1523" pluginId="5">
+   <Position x1="1301" y1="1523">
     <Name>Noise Suppressor for Voice (Stereo)</Name>
    </Position>
-   <Position x1="1570" y1="1523" pluginId="6">
+   <Position x1="1570" y1="1523">
     <Name>Audio Gain (Stereo)</Name>
    </Position>
-   <Position x1="1226" y1="1364" pluginId="7">
+   <Position x1="1226" y1="1364">
     <Name>MIDI Transpose</Name>
    </Position>
-   <Position x1="1399" y1="1290" pluginId="8">
-    <Name>Nyasynth</Name>
-   </Position>
-   <Position x1="1400" y1="1364" pluginId="9">
-    <Name>Fluida</Name>
-   </Position>
-   <Position x1="1227" y1="1290" pluginId="10">
-    <Name>MIDI File</Name>
-   </Position>
-   <Position x1="1635" y1="1194" pluginId="11">
-    <Name>LSP Return Stereo</Name>
-   </Position>
-   <Position x1="1941" y1="1513">
-    <Name>equibop-267</Name>
-   </Position>
-   <Position x1="683" y1="1205">
-    <Name>equibop</Name>
+   <Position x1="1387" y1="974">
+    <Name>Carla</Name>
    </Position>
   </Positions>
  </ExternalPatchbay>

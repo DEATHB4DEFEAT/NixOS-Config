@@ -1,0 +1,171 @@
+{
+  "views": [
+    {
+      "index": 1,
+      "default_port_types": "ALL",
+      "ALL": {
+        "Null Comms Source": {
+          "INPUT|OUTPUT": {
+            "pos": [594, -34]
+          }
+        },
+        "HyperX QuadCast Analog Stereo": {
+          "INPUT": {
+            "pos": [1394, -394]
+          },
+          "OUTPUT": {
+            "pos": [18, -22]
+          }
+        },
+        "BRIO 300 Mono": {
+          "INPUT": {
+            "pos": [402, 2]
+          },
+          "OUTPUT": {
+            "pos": [66, 62]
+          }
+        },
+        "Null Experimental Source": {
+          "INPUT|OUTPUT": {
+            "pos": [-254, 74],
+            "flags": "HIDDEN"
+          }
+        },
+        "Null General Sink": {
+          "INPUT|OUTPUT": {
+            "pos": [434, -358]
+          }
+        },
+        "Navi 31 HDMI/DP Audio Digital Stereo (HDMI 2) [Sceptre L27]": {
+          "INPUT": {
+            "pos": [1394, -310]
+          },
+          "OUTPUT": {
+            "pos": [-238, 206],
+            "flags": "HIDDEN"
+          }
+        },
+        "Null Music Sink": {
+          "INPUT|OUTPUT": {
+            "pos": [2, -370]
+          }
+        },
+        "Null Comms Sink": {
+          "INPUT|OUTPUT": {
+            "pos": [2, -310]
+          }
+        },
+        "Null Experimental Sink": {
+          "INPUT|OUTPUT": {
+            "pos": [-254, 14],
+            "flags": "HIDDEN"
+          }
+        },
+        "PipeWire ALSA [code]/ALSA Capture [code]": {
+          "INPUT|OUTPUT": {
+            "pos": [1010, 14]
+          }
+        },
+        "BLE MIDI 1": {
+          "INPUT": {
+            "pos": [418, -454],
+            "flags": "HIDDEN"
+          },
+          "OUTPUT": {
+            "pos": [-190, 62],
+            "flags": "HIDDEN"
+          }
+        },
+        "Midi Through": {
+          "INPUT": {
+            "pos": [594, 26],
+            "flags": "HIDDEN"
+          },
+          "OUTPUT": {
+            "pos": [-190, 110],
+            "flags": "HIDDEN"
+          }
+        },
+        "Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo": {
+          "INPUT|OUTPUT": {
+            "pos": [194, -394]
+          }
+        },
+        "Carla-Multi-Client.Carla_2/LSP Limiter Stereo": {
+          "INPUT|OUTPUT": {
+            "pos": [834, -346]
+          }
+        },
+        "Carla-Multi-Client.Carla_2/Deaf .(": {
+          "INPUT|OUTPUT": {
+            "pos": [1218, -394]
+          }
+        },
+        "Carla-Multi-Client.Carla_2/Out Headphones": {
+          "INPUT|OUTPUT": {
+            "pos": [1042, -394]
+          }
+        },
+        "Carla-Multi-Client.Carla_2/Out Speakers": {
+          "INPUT|OUTPUT": {
+            "pos": [1042, -286]
+          }
+        },
+        "Carla-Multi-Client.Carla_2/Noise Suppressor for Voice (Stereo)": {
+          "INPUT|OUTPUT": {
+            "pos": [226, -70]
+          }
+        },
+        "Carla-Multi-Client.Carla_2/Audio Gain (Stereo)": {
+          "INPUT|OUTPUT": {
+            "pos": [402, -58]
+          }
+        },
+        "Carla-Multi-Client.Carla_2/MIDI Transpose": {
+          "INPUT|OUTPUT": {
+            "pos": [226, -238]
+          }
+        },
+        "Carla-Multi-Client.Carla_2/Nyasynth": {
+          "INPUT|OUTPUT": {
+            "pos": [434, -298]
+          }
+        },
+        "Carla-Multi-Client.Carla_2/LSP Return Stereo": {
+          "INPUT|OUTPUT": {
+            "pos": [642, -346]
+          }
+        },
+        "Portable G": {
+          "INPUT": {
+            "pos": [-254, -226],
+            "flags": "HIDDEN"
+          },
+          "OUTPUT": {
+            "pos": [34, -250]
+          }
+        },
+        "PipeWire ALSA [code]/ALSA Capture [code]-223": {
+          "INPUT|OUTPUT": {
+            "pos": [642, -232]
+          }
+        },
+        "Hyprland": {
+          "INPUT|OUTPUT": {
+            "pos": [642, -232]
+          }
+        },
+        "PipeWire ALSA [code]/ALSA Capture [code]-179": {
+          "INPUT|OUTPUT": {
+            "pos": [642, -232]
+          }
+        }
+      }
+    }
+  ],
+  "custom_names": {
+    "groups": {},
+    "ports": {}
+  },
+  "version": "0.18.0"
+}

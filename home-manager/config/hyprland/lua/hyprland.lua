@@ -55,7 +55,8 @@ hl.on("hyprland.start", function()
         "kwalletd6",
         -- "ckb-next -b",
         --? Wait so default windows can connect in audio config
-        { "sleep 10; pw-jack carla $HOME/.setup/home-manager/config/apps/config/carla.carxp", { workspace = "4 silent" } },
+        -- { "sleep 10; pw-jack carla $HOME/.setup/home-manager/config/apps/config/audio/carla.carxp", { workspace = "4 silent" } },
+        { "raysession -r $HOME/.setup/home-manager/config/apps/config/audio/Ray -s Default", { workspace = "4 silent" } },
         { "equibop", { workspace = "1 silent" } },
         -- { "sleep 5; finamp", { workspace = "special:magic silent" } },
         -- { "feishin", { workspace = "special:magic silent" } },

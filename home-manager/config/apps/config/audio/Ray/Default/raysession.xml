@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE RAYSESSION>
+<RAYSESSION VERSION="0.18.0" name="Default">
+  <Clients>
+    <client id="patch" launched="true" executable="ray-jackpatch" name="JACK Connections" icon="curve-connector" prefix_mode="1" protocol="Internal" />
+    <client id="Carla_2" launched="true" executable="carla-jack-multi" name="Carla-Multi-Client" label="Carla" prefix_mode="1" gui_visible="false" jack_naming="true" template_origin="Carla" />
+  </Clients>
+  <RemovedClients>
+    <client id="Carla" executable="carla-jack-multi" arguments="/home/death/.setup/home-manager/config/apps/config/audio/carla.carxp" name="Carla-Multi-Client" label="Carla" prefix_mode="1" jack_naming="true" template_origin="Carla" />
+  </RemovedClients>
+  <Windows />
+</RAYSESSION>

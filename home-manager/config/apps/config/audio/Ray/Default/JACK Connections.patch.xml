@@ -1,0 +1,225 @@
+<RAY-JACKPATCH>
+  <connection from="HyperX QuadCast Analog Stereo:capture_FL" to="Noise Suppressor for Voice (Stereo):Input (L)" />
+  <connection from="HyperX QuadCast Analog Stereo:capture_FR" to="Noise Suppressor for Voice (Stereo):Input (R)" />
+  <connection from="Deaf .(:output_1" to="HyperX QuadCast Analog Stereo:playback_FL" />
+  <connection from="Deaf .(:output_2" to="HyperX QuadCast Analog Stereo:playback_FR" />
+  <connection from="LSP Sidechain Compressor Stereo:Output L" to="Null General Sink:playback_FL" />
+  <connection from="LSP Sidechain Compressor Stereo:Output R" to="Null General Sink:playback_FR" />
+  <connection from="LSP Return Stereo:Output L" to="LSP Limiter Stereo:Input L" />
+  <connection from="LSP Return Stereo:Output R" to="LSP Limiter Stereo:Input R" />
+  <connection from="LSP Limiter Stereo:Output L" to="Out Headphones:input_1" />
+  <connection from="LSP Limiter Stereo:Output L" to="Out Speakers:input_1" />
+  <connection from="LSP Limiter Stereo:Output R" to="Out Headphones:input_2" />
+  <connection from="LSP Limiter Stereo:Output R" to="Out Speakers:input_2" />
+  <connection from="Noise Suppressor for Voice (Stereo):Output (L)" to="Audio Gain (Stereo):input_1" />
+  <connection from="Noise Suppressor for Voice (Stereo):Output (R)" to="Audio Gain (Stereo):input_2" />
+  <connection from="Audio Gain (Stereo):output_1" to="Null Comms Source:playback_FL" />
+  <connection from="Audio Gain (Stereo):output_2" to="Null Comms Source:playback_FR" />
+  <connection from="Nyasynth:output_1" to="Null Comms Source:playback_FL" />
+  <connection from="Nyasynth:output_1" to="LSP Return Stereo:Input L" />
+  <connection from="Nyasynth:output_2" to="Null Comms Source:playback_FR" />
+  <connection from="Nyasynth:output_2" to="LSP Return Stereo:Input R" />
+  <connection from="Fluida:Out" to="Null Comms Source:playback_FL" />
+  <connection from="Fluida:Out" to="LSP Return Stereo:Input L" />
+  <connection from="Fluida:Out1" to="Null Comms Source:playback_FR" />
+  <connection from="Fluida:Out1" to="LSP Return Stereo:Input R" />
+  <connection from="Out Speakers:output_1" to="Navi 31 HDMI/DP Audio Digital Stereo (HDMI 2) [Sceptre L27]:playback_FL" />
+  <connection from="Out Speakers:output_2" to="Navi 31 HDMI/DP Audio Digital Stereo (HDMI 2) [Sceptre L27]:playback_FR" />
+  <connection from="Out Headphones:output_1" to="Deaf .(:input_1" />
+  <connection from="Out Headphones:output_2" to="Deaf .(:input_2" />
+  <connection from="Null General Sink:monitor_FL" to="LSP Return Stereo:Input L" />
+  <connection from="Null General Sink:monitor_FR" to="LSP Return Stereo:Input R" />
+  <connection from="Null Music Sink:monitor_FL" to="LSP Sidechain Compressor Stereo:Input L" />
+  <connection from="Null Music Sink:monitor_FR" to="LSP Sidechain Compressor Stereo:Input R" />
+  <connection from="Null Comms Sink:monitor_FL" to="LSP Sidechain Compressor Stereo:Sidechain input Left" />
+  <connection from="Null Comms Sink:monitor_FL" to="LSP Return Stereo:Input L" />
+  <connection from="Null Comms Sink:monitor_FR" to="LSP Sidechain Compressor Stereo:Sidechain input Right" />
+  <connection from="Null Comms Sink:monitor_FR" to="LSP Return Stereo:Input R" />
+  <connection from="MIDI Transpose:events-out" to="Fluida:events-in" />
+  <connection from="MIDI Transpose:events-out" to="Nyasynth:events-in" />
+  <connection from="MIDI File:events-out" to="Nyasynth:events-in" />
+  <connection from="MIDI File:events-out" to="Fluida:events-in" />
+  <connection from="Null Comms Source:capture_FL" to="PipeWire ALSA [code]/ALSA Capture [code]:input_FL" />
+  <connection from="Null Comms Source:capture_FR" to="PipeWire ALSA [code]/ALSA Capture [code]:input_FR" />
+  <connection from="Null Comms Source:capture_FL" to="Carla:audio-in1" />
+  <connection from="Null Comms Source:capture_FR" to="Carla:audio-in2" />
+  <connection from="Carla:audio-out1" to="Null General Sink:playback_FL" />
+  <connection from="Carla:audio-out2" to="Null General Sink:playback_FR" />
+  <connection from="Null Music Sink:monitor_FL" to="Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Input L" nsm_client_to="Carla_2" />
+  <connection from="Null Music Sink:monitor_FR" to="Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Input R" nsm_client_to="Carla_2" />
+  <connection from="Null Comms Sink:monitor_FL" to="Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Sidechain input Left" nsm_client_to="Carla_2" />
+  <connection from="Null Comms Sink:monitor_FR" to="Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Sidechain input Right" nsm_client_to="Carla_2" />
+  <connection from="Null Comms Sink:monitor_FL" to="Carla-Multi-Client.Carla_2/LSP Return Stereo:Input L" nsm_client_to="Carla_2" />
+  <connection from="Null Comms Sink:monitor_FR" to="Carla-Multi-Client.Carla_2/LSP Return Stereo:Input R" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Output L" to="Null General Sink:playback_FL" nsm_client_from="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo:Output R" to="Null General Sink:playback_FR" nsm_client_from="Carla_2" />
+  <connection from="Null General Sink:monitor_FL" to="Carla-Multi-Client.Carla_2/LSP Return Stereo:Input L" nsm_client_to="Carla_2" />
+  <connection from="Null General Sink:monitor_FR" to="Carla-Multi-Client.Carla_2/LSP Return Stereo:Input R" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/LSP Return Stereo:Output L" to="Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Input L" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/LSP Return Stereo:Output R" to="Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Input R" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Output L" to="Carla-Multi-Client.Carla_2/Out Headphones:input_1" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Output R" to="Carla-Multi-Client.Carla_2/Out Headphones:input_2" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Output L" to="Carla-Multi-Client.Carla_2/Out Speakers:input_1" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/LSP Limiter Stereo:Output R" to="Carla-Multi-Client.Carla_2/Out Speakers:input_2" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Out Speakers:output_1" to="Navi 31 HDMI/DP Audio Digital Stereo (HDMI 2) [Sceptre L27]:playback_FL" nsm_client_from="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Out Speakers:output_2" to="Navi 31 HDMI/DP Audio Digital Stereo (HDMI 2) [Sceptre L27]:playback_FR" nsm_client_from="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Out Headphones:output_1" to="Carla-Multi-Client.Carla_2/Deaf .(:input_1" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Out Headphones:output_2" to="Carla-Multi-Client.Carla_2/Deaf .(:input_2" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Deaf .(:output_1" to="HyperX QuadCast Analog Stereo:playback_FL" nsm_client_from="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Deaf .(:output_2" to="HyperX QuadCast Analog Stereo:playback_FR" nsm_client_from="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/MIDI Transpose:events-out" to="Carla-Multi-Client.Carla_2/Nyasynth:events-in" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Nyasynth:output_1" to="Carla-Multi-Client.Carla_2/LSP Return Stereo:Input L" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Nyasynth:output_2" to="Carla-Multi-Client.Carla_2/LSP Return Stereo:Input R" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="HyperX QuadCast Analog Stereo:capture_FL" to="Carla-Multi-Client.Carla_2/Noise Suppressor for Voice (Stereo):Input (L)" nsm_client_to="Carla_2" />
+  <connection from="HyperX QuadCast Analog Stereo:capture_FR" to="Carla-Multi-Client.Carla_2/Noise Suppressor for Voice (Stereo):Input (R)" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Noise Suppressor for Voice (Stereo):Output (L)" to="Carla-Multi-Client.Carla_2/Audio Gain (Stereo):input_1" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Noise Suppressor for Voice (Stereo):Output (R)" to="Carla-Multi-Client.Carla_2/Audio Gain (Stereo):input_2" nsm_client_from="Carla_2" nsm_client_to="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Audio Gain (Stereo):output_1" to="Null Comms Source:playback_FL" nsm_client_from="Carla_2" />
+  <connection from="Carla-Multi-Client.Carla_2/Audio Gain (Stereo):output_2" to="Null Comms Source:playback_FR" nsm_client_from="Carla_2" />
+  <connection from="Midi-Bridge:Portable G: MIDI 1 (capture)" to="Carla-Multi-Client.Carla_2/MIDI Transpose:events-in" nsm_client_to="Carla_2" />
+  <graph>
+    <group name="Null General Sink">
+      <in_port name="playback_FL" />
+      <in_port name="playback_FR" />
+      <out_port name="monitor_FL" />
+      <out_port name="monitor_FR" />
+    </group>
+    <group name="HyperX QuadCast Analog Stereo">
+      <in_port name="playback_FL" />
+      <in_port name="playback_FR" />
+      <out_port name="capture_FL" />
+      <out_port name="capture_FR" />
+      <out_port name="monitor_FL" />
+      <out_port name="monitor_FR" />
+    </group>
+    <group name="Navi 31 HDMI/DP Audio Digital Stereo (HDMI 2) [Sceptre L27]">
+      <in_port name="playback_FL" />
+      <in_port name="playback_FR" />
+      <out_port name="monitor_FL" />
+      <out_port name="monitor_FR" />
+    </group>
+    <group name="Null Music Sink">
+      <in_port name="playback_FL" />
+      <in_port name="playback_FR" />
+      <out_port name="monitor_FL" />
+      <out_port name="monitor_FR" />
+    </group>
+    <group name="Null Comms Sink">
+      <in_port name="playback_FL" />
+      <in_port name="playback_FR" />
+      <out_port name="monitor_FL" />
+      <out_port name="monitor_FR" />
+    </group>
+    <group name="Null Experimental Sink">
+      <in_port name="playback_FL" />
+      <in_port name="playback_FR" />
+      <out_port name="monitor_FL" />
+      <out_port name="monitor_FR" />
+    </group>
+    <group name="Null Comms Source">
+      <in_port name="playback_FL" />
+      <in_port name="playback_FR" />
+      <out_port name="capture_FL" />
+      <out_port name="capture_FR" />
+      <out_port name="monitor_FL" />
+      <out_port name="monitor_FR" />
+    </group>
+    <group name="Null Experimental Source">
+      <in_port name="playback_FL" />
+      <in_port name="playback_FR" />
+      <out_port name="capture_FL" />
+      <out_port name="capture_FR" />
+      <out_port name="monitor_FL" />
+      <out_port name="monitor_FR" />
+    </group>
+    <group name="PipeWire ALSA [code]/ALSA Capture [code]">
+      <in_port name="input_FL" />
+      <in_port name="input_FR" />
+      <out_port name="monitor_FL" />
+      <out_port name="monitor_FR" />
+    </group>
+    <group name="Midi-Bridge">
+      <in_port name="Midi Through: Port-0 (playback)" />
+      <in_port name="Portable G: MIDI 1 (playback)" />
+      <out_port name="Midi Through: Port-0 (capture)" />
+      <out_port name="Portable G: MIDI 1 (capture)" />
+    </group>
+    <group name="BLE MIDI 1">
+      <in_port name="in" />
+      <out_port name="out" />
+    </group>
+    <group name="Carla-Multi-Client.Carla_2/LSP Sidechain Compressor Stereo" nsm_client="Carla_2">
+      <in_port name="Input L" />
+      <in_port name="Input R" />
+      <in_port name="Sidechain input Left" />
+      <in_port name="Sidechain input Right" />
+      <in_port name="events-in" />
+      <out_port name="Output L" />
+      <out_port name="Output R" />
+      <out_port name="events-out" />
+    </group>
+    <group name="Carla-Multi-Client.Carla_2/LSP Limiter Stereo" nsm_client="Carla_2">
+      <in_port name="Input L" />
+      <in_port name="Input R" />
+      <in_port name="events-in" />
+      <out_port name="Output L" />
+      <out_port name="Output R" />
+      <out_port name="events-out" />
+    </group>
+    <group name="Carla-Multi-Client.Carla_2/Deaf .(" nsm_client="Carla_2">
+      <in_port name="input_1" />
+      <in_port name="input_2" />
+      <in_port name="events-in" />
+      <out_port name="output_1" />
+      <out_port name="output_2" />
+    </group>
+    <group name="Carla-Multi-Client.Carla_2/Out Headphones" nsm_client="Carla_2">
+      <in_port name="input_1" />
+      <in_port name="input_2" />
+      <in_port name="events-in" />
+      <out_port name="output_1" />
+      <out_port name="output_2" />
+    </group>
+    <group name="Carla-Multi-Client.Carla_2/Out Speakers" nsm_client="Carla_2">
+      <in_port name="input_1" />
+      <in_port name="input_2" />
+      <in_port name="events-in" />
+      <out_port name="output_1" />
+      <out_port name="output_2" />
+    </group>
+    <group name="Carla-Multi-Client.Carla_2/Noise Suppressor for Voice (Stereo)" nsm_client="Carla_2">
+      <in_port name="Input (L)" />
+      <in_port name="Input (R)" />
+      <in_port name="events-in" />
+      <out_port name="Output (L)" />
+      <out_port name="Output (R)" />
+    </group>
+    <group name="Carla-Multi-Client.Carla_2/Audio Gain (Stereo)" nsm_client="Carla_2">
+      <in_port name="input_1" />
+      <in_port name="input_2" />
+      <in_port name="events-in" />
+      <out_port name="output_1" />
+      <out_port name="output_2" />
+    </group>
+    <group name="Carla-Multi-Client.Carla_2/MIDI Transpose" nsm_client="Carla_2">
+      <in_port name="events-in" />
+      <out_port name="events-out" />
+    </group>
+    <group name="Carla-Multi-Client.Carla_2/Nyasynth" nsm_client="Carla_2">
+      <in_port name="events-in" />
+      <out_port name="output_1" />
+      <out_port name="output_2" />
+    </group>
+    <group name="Carla-Multi-Client.Carla_2/LSP Return Stereo" nsm_client="Carla_2">
+      <in_port name="Input L" />
+      <in_port name="Input R" />
+      <in_port name="events-in" />
+      <out_port name="Output L" />
+      <out_port name="Output R" />
+      <out_port name="events-out" />
+    </group>
+    <group name="BRIO 300 Mono">
+      <out_port name="capture_MONO" />
+    </group>
+  </graph>
+</RAY-JACKPATCH>
